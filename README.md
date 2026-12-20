@@ -18,7 +18,7 @@ I build tools where **finite element methods meet machine learning**: from class
 - Uncertainty quantification for engineering ML models
 
 ### 🛠️ Tools
-**Languages:** Python, MATLAB
+**Languages:** Python, MATLAB, Java
 **ML / scientific:** PyTorch, scikit-learn, NumPy, pandas, FEniCS
 **Engineering:** FEM, structural mechanics, ETABS, SAP2000
 **Deployment:** FastAPI, Streamlit, Docker, GitHub Actions
