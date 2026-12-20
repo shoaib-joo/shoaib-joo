@@ -1,7 +1,7 @@
 # Hi, I'm Shoaib 👋
 
 Structural engineer turned **simulation + machine learning** developer.
-I'm doing an MSc in Digital Engineering at **Bauhaus-Universität Weimar**, after a BSc in civil engineering and work as a structural engineer (ETABS, SAP2000).
+I'm doing an MSc in Digital Engineering at **Bauhaus-Universität Weimar**, after a Bachelors in Engineering and work as a HiWi at MFPA Weimar.
 
 I build tools where **finite element methods meet machine learning**: from classical structural analysis to data-driven models and physics-informed neural networks.
 
